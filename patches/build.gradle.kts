@@ -13,7 +13,6 @@ plugins {
 group = "app.template"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
         name = "Morphe Patches"
         description = "Patches for apps I like"
