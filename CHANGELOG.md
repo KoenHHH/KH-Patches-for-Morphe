@@ -1,3 +1,9 @@
+## [1.2.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-30)
+
+### ✨ New Features
+
+* AdAway AMOLED black theme and accent color patches ([410799f](https://github.com/KoenHHH/Morphe-Patches/commit/410799f3828aaf004edb2046c9d0d3742ea175d1))
+
 ## [1.1.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.0.0...v1.1.0) (2026-12-30)
 
 ### ✨ New Features

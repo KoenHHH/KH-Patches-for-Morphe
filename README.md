@@ -19,11 +19,12 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/KoenHHH/Morphe-Patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**BCR-GUI**](PATCHES.md#bcr-gui-comgithubnicoracbcrgui) | 2 | `1.16.3` | [`com.github.nicorac.bcrgui`](https://play.google.com/store/apps/details?id=com.github.nicorac.bcrgui) |
+| 1 | [**AdAway**](PATCHES.md#adaway-orgadaway) | 2 | `6.1.4` | [`org.adaway`](https://play.google.com/store/apps/details?id=org.adaway) |
+| 2 | [**BCR-GUI**](PATCHES.md#bcr-gui-comgithubnicoracbcrgui) | 2 | `1.16.3` | [`com.github.nicorac.bcrgui`](https://play.google.com/store/apps/details?id=com.github.nicorac.bcrgui) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally
