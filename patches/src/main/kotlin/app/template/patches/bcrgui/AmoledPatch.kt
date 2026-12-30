@@ -9,6 +9,7 @@ import app.morphe.patcher.patch.rawResourcePatch
 private val COMPATIBILITY_BCR_GUI = Compatibility(
     name = "BCR-GUI",
     packageName = "com.github.nicorac.bcrgui",
+    description = "Companion app for managing and organizing call recordings.",
     apkFileType = ApkFileType.APK,
     appIconColor = 0x43A047,
     targets = listOf(AppTarget(version = null), AppTarget(version = "1.16.3"))
