@@ -6,6 +6,8 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
 import android.graphics.Color;
+import android.graphics.drawable.ColorDrawable;
+import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
@@ -15,7 +17,7 @@ import java.util.WeakHashMap;
 
 /** Runtime part of the AdAway patches. init() is called from AdAwayApplication.onCreate. */
 public final class Morphe implements Application.ActivityLifecycleCallbacks {
-    private final WeakHashMap<Activity, Boolean> applied = new WeakHashMap<>();
+    private final WeakHashMap<Activity, String> applied = new WeakHashMap<>();
 
     public static void init(Application app) {
         app.registerActivityLifecycleCallbacks(new Morphe());
@@ -35,30 +37,51 @@ public final class Morphe implements Application.ActivityLifecycleCallbacks {
         return night && res(a, "MorpheAmoled", "style") != 0 && prefs(a).getBoolean("amoled", true);
     }
 
+    /** What a screen was drawn with; screens further back are redrawn when it changes. */
+    private static String look(Activity a) {
+        return amoled(a) + ":" + prefs(a).getInt("accent", 0);
+    }
+
     @Override
     public void onActivityCreated(Activity a, Bundle state) {
         // Runs inside super.onCreate(), before the app inflates its layout.
         if (Build.VERSION.SDK_INT >= 30) Accent.apply(a);
         boolean on = amoled(a);
-        applied.put(a, on);
+        applied.put(a, look(a));
         if (on) a.getTheme().applyStyle(res(a, "MorpheAmoled", "style"), true);
     }
 
     @Override
     public void onActivityResumed(Activity a) {
-        Boolean was = applied.get(a);
-        if (was != null && was != amoled(a)) {
+        String was = applied.get(a);
+        if (was != null && !was.equals(look(a))) {
             a.recreate();
             return;
         }
-        if (was == null || !was) return;
+        if (!amoled(a)) return;
         // The home header uses colorPrimary, so blacken it separately.
         View header = a.findViewById(res(a, "headerFrameLayout", "id"));
         if (header == null) return;
-        header.setBackgroundColor(Color.BLACK);
+        // AdAway repaints it once its data has loaded, so check again before every draw.
+        if (header.getTag() == null) {
+            header.setTag("morphe");
+            header.getViewTreeObserver().addOnPreDrawListener(() -> {
+                blacken(header);
+                return true;
+            });
+        }
+        blacken(header);
         for (String id : new String[]{"appNameTextView", "versionTextView", "appDescriptionTextView"}) {
             View v = a.findViewById(res(a, id, "id"));
             if (v instanceof TextView) ((TextView) v).setTextColor(Color.WHITE);
+        }
+    }
+
+    private static void blacken(View v) {
+        Drawable background = v.getBackground();
+        if (!(background instanceof ColorDrawable)
+                || ((ColorDrawable) background).getColor() != Color.BLACK) {
+            v.setBackgroundColor(Color.BLACK);
         }
     }
 
