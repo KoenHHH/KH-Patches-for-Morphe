@@ -1,3 +1,9 @@
+## [1.1.0-dev.4](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0-dev.3...v1.1.0-dev.4) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* add description ([2a24cc5](https://github.com/KoenHHH/Morphe-Patches/commit/2a24cc5c7d85fcb4b78913cf0107cfe93e45268f))
+
 ## [1.1.0-dev.3](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-30)
 
 ### 🐛 Bug Fixes
