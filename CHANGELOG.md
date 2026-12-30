@@ -1,3 +1,15 @@
+## [1.2.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0...v1.2.0) (2026-12-30)
+
+### ✨ New Features
+
+* AdAway AMOLED black theme and accent color patches ([410799f](https://github.com/KoenHHH/Morphe-Patches/commit/410799f3828aaf004edb2046c9d0d3742ea175d1))
+
+### 🐛 Bug Fixes
+
+* AdAway accent color and inline Morphe settings like BCR-GUI ([bf5628e](https://github.com/KoenHHH/Morphe-Patches/commit/bf5628ec7dd5374934c55268c3fae88c50e1bbfe))
+* AdAway AMOLED card style ([6d9b480](https://github.com/KoenHHH/Morphe-Patches/commit/6d9b480eb34d4deaf151c198b4941d5b080ad33d))
+* AdAway home header and accent refresh on open screens ([76632f7](https://github.com/KoenHHH/Morphe-Patches/commit/76632f789d82ad94cf610abcad7c3ad4677a9c1c))
+
 ## [1.2.0-dev.4](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0-dev.3...v1.2.0-dev.4) (2026-12-30)
 
 ### 🐛 Bug Fixes
