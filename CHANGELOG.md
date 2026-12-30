@@ -1,3 +1,12 @@
+## 1.0.0-dev.1 (2026-12-30)
+
+### ✨ New Features
+
+* AMOLED black theme ([7c212f7](https://github.com/KoenHHH/Morphe-Patches/commit/7c212f7da7fb132dc91de2483f5fc375a658f69b))
+* AMOLED black theme ([f1061ae](https://github.com/KoenHHH/Morphe-Patches/commit/f1061aee187b471397a3bfa8d70c75b47c7c94d6))
+* AMOLED black theme ([bdbf2fc](https://github.com/KoenHHH/Morphe-Patches/commit/bdbf2fcc5c29588224f364ef5e6310bc37c22d01))
+* AMOLED black theme , ([8155d28](https://github.com/KoenHHH/Morphe-Patches/commit/8155d2846b6eeb29e146630ff44c16a267c97133))
+
 ## [1.0.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-30)
 
 ### ✨ New Features
