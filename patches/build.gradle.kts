@@ -15,7 +15,7 @@ group = "app.template"
 patches {
     about {
         name = "Morphe Patches"
-        description = "Patches for apps I have installed"
+        description = "Patches for apps i have installed"
         source = "https://github.com/KoenHHH/morphe-patches"
         author = "Awesome dev"
         contact = "na"
