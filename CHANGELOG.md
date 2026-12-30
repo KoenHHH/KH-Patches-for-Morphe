@@ -1,3 +1,9 @@
+## [1.1.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-30)
+
+### ✨ New Features
+
+* separate accent color patch ([1c17042](https://github.com/KoenHHH/Morphe-Patches/commit/1c170427495040f6d0c694e87d9035f670abb9b5))
+
 ## [1.1.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-30)
 
 ### ✨ New Features
