@@ -30,7 +30,7 @@ var root = document.documentElement;
       if (!section) {
         section = document.createElement('div');
         section.id = 'morphe-look';
-        section.innerHTML = '<ion-item-divider><h4>Theme</h4></ion-item-divider>';
+        section.innerHTML = '<ion-item-divider><h4>Morphe</h4></ion-item-divider>';
         list.appendChild(section);
       }
       var box = document.createElement('div');
