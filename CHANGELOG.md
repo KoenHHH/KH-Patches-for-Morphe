@@ -1,3 +1,9 @@
+## [1.2.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* AdAway AMOLED card style ([6d9b480](https://github.com/KoenHHH/Morphe-Patches/commit/6d9b480eb34d4deaf151c198b4941d5b080ad33d))
+
 ## [1.2.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-30)
 
 ### ✨ New Features
