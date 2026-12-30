@@ -1,3 +1,9 @@
+## [1.1.0-dev.3](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* rename settings heading ([67c3138](https://github.com/KoenHHH/Morphe-Patches/commit/67c31385f59c17330503111197369c0191a228ef))
+
 ## [1.1.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-30)
 
 ### ✨ New Features
