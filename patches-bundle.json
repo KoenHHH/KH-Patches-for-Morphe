@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-30T15:07:42",
-  "description": "## [1.1.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.0.0...v1.1.0) (2026-12-30)\n\n### ✨ New Features\n\n* accent color wheel ([67b8785](https://github.com/KoenHHH/Morphe-Patches/commit/67b8785a47fe3c53813d68fbc73b0b0f6cd020f6))\n* separate accent color patch ([1c17042](https://github.com/KoenHHH/Morphe-Patches/commit/1c170427495040f6d0c694e87d9035f670abb9b5))\n\n### 🐛 Bug Fixes\n\n* add description ([2a24cc5](https://github.com/KoenHHH/Morphe-Patches/commit/2a24cc5c7d85fcb4b78913cf0107cfe93e45268f))\n* rename settings heading ([67c3138](https://github.com/KoenHHH/Morphe-Patches/commit/67c31385f59c17330503111197369c0191a228ef))",
-  "download_url": "https://github.com/KoenHHH/Morphe-Patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-30T23:21:58",
+  "description": "## [1.2.0-dev.4](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0-dev.3...v1.2.0-dev.4) (2026-12-30)\n\n### 🐛 Bug Fixes\n\n* AdAway home header and accent refresh on open screens ([76632f7](https://github.com/KoenHHH/Morphe-Patches/commit/76632f789d82ad94cf610abcad7c3ad4677a9c1c))",
+  "download_url": "https://github.com/KoenHHH/Morphe-Patches/releases/download/v1.2.0-dev.4/patches-1.2.0-dev.4.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.2.0-dev.4"
 }
