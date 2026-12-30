@@ -40,8 +40,8 @@ ion-toolbar { --background: #000 !important; }
 
 @Suppress("unused")
 val amoledThemePatch = rawResourcePatch(
-    name = "AMOLED black theme",
-    description = "Forces a pure black theme.",
+    name = "AMOLED black theme for BCR-GUI",
+    description = "Forces a pure black theme for BCR-GUI.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_BCR_GUI)
