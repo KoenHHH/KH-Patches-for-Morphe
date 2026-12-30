@@ -1,3 +1,9 @@
+## [1.2.0-dev.3](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0-dev.2...v1.2.0-dev.3) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* AdAway accent color and inline Morphe settings like BCR-GUI ([bf5628e](https://github.com/KoenHHH/Morphe-Patches/commit/bf5628ec7dd5374934c55268c3fae88c50e1bbfe))
+
 ## [1.2.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2026-12-30)
 
 ### 🐛 Bug Fixes

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.2.0-dev.2** (`dev`) · **4 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0-dev.3** (`dev`) · **4 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -10,8 +10,8 @@
 
 | Patch | Details |
 |---|---|
-| **AMOLED Black Theme** | Adds an AMOLED black switch to the Morphe menu in AdAway's settings. |
-| **Accent Color** | Adds an accent color wheel to the Morphe menu in AdAway's settings (Android 14+). |
+| **AMOLED Black Theme** | Adds an AMOLED black switch to the Morphe section in AdAway's settings. |
+| **Accent Color** | Adds an accent color wheel to the Morphe section in AdAway's settings (Android 11+). |
 
 ---
 
