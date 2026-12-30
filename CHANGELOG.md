@@ -1,3 +1,15 @@
+## [1.1.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.0.0...v1.1.0) (2026-12-30)
+
+### ✨ New Features
+
+* accent color wheel ([67b8785](https://github.com/KoenHHH/Morphe-Patches/commit/67b8785a47fe3c53813d68fbc73b0b0f6cd020f6))
+* separate accent color patch ([1c17042](https://github.com/KoenHHH/Morphe-Patches/commit/1c170427495040f6d0c694e87d9035f670abb9b5))
+
+### 🐛 Bug Fixes
+
+* add description ([2a24cc5](https://github.com/KoenHHH/Morphe-Patches/commit/2a24cc5c7d85fcb4b78913cf0107cfe93e45268f))
+* rename settings heading ([67c3138](https://github.com/KoenHHH/Morphe-Patches/commit/67c31385f59c17330503111197369c0191a228ef))
+
 ## [1.1.0-dev.4](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0-dev.3...v1.1.0-dev.4) (2026-12-30)
 
 ### 🐛 Bug Fixes
