@@ -1,3 +1,9 @@
+## [1.2.0-dev.4](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0-dev.3...v1.2.0-dev.4) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* AdAway home header and accent refresh on open screens ([76632f7](https://github.com/KoenHHH/Morphe-Patches/commit/76632f789d82ad94cf610abcad7c3ad4677a9c1c))
+
 ## [1.2.0-dev.3](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0-dev.2...v1.2.0-dev.3) (2026-12-30)
 
 ### 🐛 Bug Fixes
