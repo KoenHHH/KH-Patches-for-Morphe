@@ -1,3 +1,9 @@
+## [1.1.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-30)
+
+### ✨ New Features
+
+* accent color wheel ([67b8785](https://github.com/KoenHHH/Morphe-Patches/commit/67b8785a47fe3c53813d68fbc73b0b0f6cd020f6))
+
 ## 1.0.0 (2026-12-30)
 
 ### ✨ New Features

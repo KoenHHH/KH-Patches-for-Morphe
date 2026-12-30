@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **1 patch** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -10,6 +10,6 @@
 
 | Patch | Details |
 |---|---|
-| **AMOLED black theme for BCR-GUI** | Forces a pure black theme for BCR-GUI. |
+| **AMOLED Black Theme** | Adds AMOLED black and accent color options to the app's settings. |
 
 ---
