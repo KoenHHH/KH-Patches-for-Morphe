@@ -6,6 +6,7 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
 import android.graphics.Color;
+import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.TextView;
@@ -14,7 +15,6 @@ import java.util.WeakHashMap;
 
 /** Runtime part of the AdAway patches. init() is called from AdAwayApplication.onCreate. */
 public final class Morphe implements Application.ActivityLifecycleCallbacks {
-    static final String EXTRA = "morphe";
     private final WeakHashMap<Activity, Boolean> applied = new WeakHashMap<>();
 
     public static void init(Application app) {
@@ -29,7 +29,7 @@ public final class Morphe implements Application.ActivityLifecycleCallbacks {
         return c.getResources().getIdentifier(name, type, c.getPackageName());
     }
 
-    private static boolean amoled(Activity a) {
+    static boolean amoled(Activity a) {
         boolean night = (a.getResources().getConfiguration().uiMode
                 & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
         return night && res(a, "MorpheAmoled", "style") != 0 && prefs(a).getBoolean("amoled", true);
@@ -38,18 +38,10 @@ public final class Morphe implements Application.ActivityLifecycleCallbacks {
     @Override
     public void onActivityCreated(Activity a, Bundle state) {
         // Runs inside super.onCreate(), before the app inflates its layout.
+        if (Build.VERSION.SDK_INT >= 30) Accent.apply(a);
         boolean on = amoled(a);
         applied.put(a, on);
         if (on) a.getTheme().applyStyle(res(a, "MorpheAmoled", "style"), true);
-    }
-
-    @Override
-    public void onActivityStarted(Activity a) {
-        // The Morphe screen borrows HelpActivity, so the manifest stays untouched (safe for mounting).
-        if (a.getIntent().getBooleanExtra(EXTRA, false)
-                && a.findViewById(android.R.id.content).findViewWithTag(EXTRA) == null) {
-            MorpheScreen.show(a);
-        }
     }
 
     @Override
@@ -71,6 +63,7 @@ public final class Morphe implements Application.ActivityLifecycleCallbacks {
     }
 
     @Override public void onActivityPaused(Activity a) {}
+    @Override public void onActivityStarted(Activity a) {}
     @Override public void onActivityStopped(Activity a) {}
     @Override public void onActivitySaveInstanceState(Activity a, Bundle out) {}
     @Override public void onActivityDestroyed(Activity a) {}

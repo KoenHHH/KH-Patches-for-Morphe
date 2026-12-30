@@ -1,50 +1,57 @@
 package app.template.extension;
 
-import android.content.Context;
-import android.content.om.FabricatedOverlay;
-import android.content.om.OverlayManager;
-import android.content.om.OverlayManagerTransaction;
+import android.app.Activity;
+import android.content.res.loader.ResourcesLoader;
+import android.content.res.loader.ResourcesProvider;
 import android.graphics.Color;
-import android.util.TypedValue;
-import android.widget.Toast;
+import android.os.ParcelFileDescriptor;
 
+import java.io.File;
+import java.io.FileOutputStream;
+import java.util.Collections;
+import java.util.TreeMap;
 
-/** Overrides the app's own color resources with a self-targeting overlay (Android 14+, no root). */
+/** Overrides the app's color resources with a generated resource table (Android 11+). */
 final class Accent {
-    private static FabricatedOverlay overlay(Context c) {
-        return new FabricatedOverlay("morphe_accent", c.getPackageName());
-    }
+    private static final ResourcesLoader LOADER = new ResourcesLoader();
+    private static ResourcesProvider provider;
+    private static Integer current;
 
-    static void set(Context c, int color) {
-        int text = Color.luminance(color) > 0.35f ? Color.BLACK : Color.WHITE;
-        FabricatedOverlay o = overlay(c);
-        // Night values are more specific than default ones, so both are needed.
-        for (String config : new String[]{null, "night"}) {
-            put(c, o, "primary", color, config);
-            put(c, o, "primaryVariant", color, config);
-            put(c, o, "onPrimary", text, config);
-        }
-        OverlayManagerTransaction t = OverlayManagerTransaction.newInstance();
-        t.registerFabricatedOverlay(o);
-        commit(c, t);
-    }
-
-    static void reset(Context c) {
-        OverlayManagerTransaction t = OverlayManagerTransaction.newInstance();
-        t.unregisterFabricatedOverlay(overlay(c).getIdentifier());
-        commit(c, t);
-    }
-
-    private static void put(Context c, FabricatedOverlay o, String name, int color, String config) {
-        o.setResourceValue(c.getPackageName() + ":color/" + name,
-                TypedValue.TYPE_INT_COLOR_ARGB8, color, config);
-    }
-
-    private static void commit(Context c, OverlayManagerTransaction t) {
+    static void apply(Activity a) {
+        if (Morphe.res(a, "morphe_accent", "string") == 0) return;
+        Integer color = Morphe.prefs(a).contains("accent") ? Morphe.prefs(a).getInt("accent", 0) : null;
         try {
-            c.getSystemService(OverlayManager.class).commit(t);
+            a.getResources().addLoaders(LOADER);
+            if (color == null ? current == null : color.equals(current)) return;
+            ResourcesProvider old = provider;
+            provider = color == null ? null : build(a, color);
+            LOADER.setProviders(provider == null
+                    ? Collections.emptyList() : Collections.singletonList(provider));
+            if (old != null) old.close();
+            current = color;
         } catch (Exception e) {
-            Toast.makeText(c, "Accent failed: " + e.getMessage(), Toast.LENGTH_LONG).show();
+            android.util.Log.e("Morphe", "Accent color failed", e);
+            android.widget.Toast.makeText(a, "Accent failed: " + e, android.widget.Toast.LENGTH_LONG).show();
         }
+    }
+
+    private static ResourcesProvider build(Activity a, int color) throws Exception {
+        TreeMap<Integer, Integer> colors = new TreeMap<>();
+        int text = Color.luminance(color) > 0.35f ? Color.BLACK : Color.WHITE;
+        put(a, colors, "primary", color);
+        put(a, colors, "primaryVariant", color);
+        put(a, colors, "onPrimary", text);
+        File file = new File(a.getCacheDir(), "morphe_accent.arsc");
+        try (FileOutputStream out = new FileOutputStream(file)) {
+            out.write(ArscTable.colors(a.getPackageName(), colors));
+        }
+        try (ParcelFileDescriptor fd = ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY)) {
+            return ResourcesProvider.loadFromTable(fd, null);
+        }
+    }
+
+    private static void put(Activity a, TreeMap<Integer, Integer> colors, String name, int value) {
+        int id = Morphe.res(a, name, "color");
+        if (id != 0) colors.put(id, value);
     }
 }

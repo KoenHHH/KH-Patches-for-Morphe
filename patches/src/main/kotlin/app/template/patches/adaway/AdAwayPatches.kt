@@ -43,20 +43,24 @@ private val hookPatch = bytecodePatch {
     }
 }
 
-// Adds the "Morphe" entry to the app's settings.
+// Adds the "Morphe" section at the bottom of the app's settings, drawn by MorphePanel.
 private val menuPatch = resourcePatch {
     dependsOn(hookPatch)
 
     execute {
+        get("res/layout/morphe_panel.xml").writeText(
+            """<?xml version="1.0" encoding="utf-8"?>
+<app.template.extension.MorphePanel xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" />
+"""
+        )
         document("res/xml/preferences_main.xml").use { document ->
-            val category = document.documentElement.child("PreferenceCategory", "app:title" to "Morphe")
-            val entry = category.child("Preference", "app:title" to "Morphe settings")
-            val intent = entry.child(
-                "intent",
-                "android:targetPackage" to "org.adaway",
-                "android:targetClass" to "org.adaway.ui.help.HelpActivity"
+            document.documentElement.child(
+                "Preference",
+                "app:layout" to "@layout/morphe_panel",
+                "app:selectable" to "false"
             )
-            intent.child("extra", "android:name" to "morphe", "android:value" to "true")
         }
     }
 }
@@ -64,7 +68,7 @@ private val menuPatch = resourcePatch {
 @Suppress("unused")
 val adAwayAmoledPatch = resourcePatch(
     name = "AMOLED Black Theme",
-    description = "Adds an AMOLED black switch to the Morphe menu in AdAway's settings.",
+    description = "Adds an AMOLED black switch to the Morphe section in AdAway's settings.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_ADAWAY)
@@ -95,7 +99,7 @@ val adAwayAmoledPatch = resourcePatch(
 @Suppress("unused")
 val adAwayAccentPatch = resourcePatch(
     name = "Accent Color",
-    description = "Adds an accent color wheel to the Morphe menu in AdAway's settings (Android 14+).",
+    description = "Adds an accent color wheel to the Morphe section in AdAway's settings (Android 11+).",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_ADAWAY)
