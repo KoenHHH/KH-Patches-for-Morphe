@@ -73,8 +73,10 @@ val adAwayAmoledPatch = resourcePatch(
     execute {
         document("res/values/styles.xml").use { document ->
             val resources = document.documentElement
-            val card = resources.child("style", "name" to "MorpheCard", "parent" to "@style/CardView.Dark")
+            val card = resources.child("style", "name" to "MorpheCard", "parent" to "")
             card.child("item", "name" to "cardBackgroundColor").textContent = "#ff0d0d0d"
+            card.child("item", "name" to "cardCornerRadius").textContent = "2dp"
+            card.child("item", "name" to "cardElevation").textContent = "2dp"
 
             val theme = resources.child("style", "name" to "MorpheAmoled", "parent" to "")
             listOf(
