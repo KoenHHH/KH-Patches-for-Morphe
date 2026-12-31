@@ -1,3 +1,9 @@
+## [1.3.0-dev.4](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* revert stay in settings change ([f66be74](https://github.com/KoenHHH/Morphe-Patches/commit/f66be74ca85bca110e8c3064b21e60f05ce2aa2d))
+
 ## [1.3.0-dev.3](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-12-31)
 
 ### 🐛 Bug Fixes
