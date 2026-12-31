@@ -69,7 +69,10 @@ public final class MorphePanel extends LinearLayout {
         while (!(c instanceof Activity) && c instanceof ContextWrapper) {
             c = ((ContextWrapper) c).getBaseContext();
         }
-        if (c instanceof Activity) ((Activity) c).recreate();
+        if (c instanceof Activity) {
+            BackToSettings.request(c);
+            ((Activity) c).recreate();
+        }
     }
 
     private void addAmoled(Context c) {
@@ -82,7 +85,7 @@ public final class MorphePanel extends LinearLayout {
         check.setChecked(Morphe.prefs(c).getBoolean("amoled", true));
         check.setOnCheckedChangeListener((v, on) -> {
             Morphe.prefs(c).edit().putBoolean("amoled", on).commit();
-            if (AmazeSkin.present(c)) AmazeSkin.restart(c);
+            if (AmazeSkin.present(c)) AmazeSkin.restart(getContext());
             else recreate();
         });
         row.addView(check, -2, -2);

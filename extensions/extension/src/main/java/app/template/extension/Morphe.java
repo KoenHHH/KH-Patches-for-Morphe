@@ -74,6 +74,7 @@ public final class Morphe implements Application.ActivityLifecycleCallbacks {
             a.recreate();
             return;
         }
+        BackToSettings.run(a);
         if (!amoled(a)) return;
         // The home header uses colorPrimary, so blacken it separately.
         View header = a.findViewById(res(a, "headerFrameLayout", "id"));

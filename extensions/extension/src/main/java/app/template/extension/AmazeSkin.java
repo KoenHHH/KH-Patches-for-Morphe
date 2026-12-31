@@ -1,6 +1,8 @@
 package app.template.extension;
 
+import android.app.Activity;
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.content.Intent;
 import android.content.SharedPreferences;
 
@@ -57,7 +59,18 @@ final class AmazeSkin {
     static void restart(Context c) {
         sync(c);
         Intent launch = c.getPackageManager().getLaunchIntentForPackage(c.getPackageName());
-        c.startActivity(Intent.makeRestartActivityTask(launch.getComponent()));
+        Context screen = c;
+        while (!(screen instanceof Activity) && screen instanceof ContextWrapper) {
+            screen = ((ContextWrapper) screen).getBaseContext();
+        }
+        Intent home = Intent.makeRestartActivityTask(launch.getComponent());
+        if (screen instanceof Activity) {
+            // Start again with the settings screen on top.
+            BackToSettings.request(c);
+            c.startActivities(new Intent[]{home, new Intent(c, screen.getClass())});
+        } else {
+            c.startActivity(home);
+        }
         Runtime.getRuntime().exit(0);
     }
 }
