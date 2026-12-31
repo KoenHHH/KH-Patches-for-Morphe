@@ -1,3 +1,9 @@
+## [1.3.0-dev.3](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* stay in settings after changing a Morphe option ([ce4de2a](https://github.com/KoenHHH/Morphe-Patches/commit/ce4de2a7941d49799179f8e4bb574c0bdae9d0f1))
+
 ## [1.3.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-31)
 
 ### ✨ New Features
