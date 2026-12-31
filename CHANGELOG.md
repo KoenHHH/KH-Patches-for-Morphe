@@ -1,3 +1,9 @@
+## [1.3.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-31)
+
+### ✨ New Features
+
+* WiFiAnalyzer AMOLED black theme and accent color patches ([a4aa81e](https://github.com/KoenHHH/Morphe-Patches/commit/a4aa81e59a4fdb80b0b1a945e48c83f2cb5dc5f9))
+
 ## [1.2.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.1.0...v1.2.0) (2026-12-30)
 
 ### ✨ New Features
