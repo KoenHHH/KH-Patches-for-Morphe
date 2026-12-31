@@ -1,3 +1,15 @@
+## [1.3.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0...v1.3.0) (2026-12-31)
+
+### ✨ New Features
+
+* Amaze AMOLED black theme patch ([7f57a3f](https://github.com/KoenHHH/Morphe-Patches/commit/7f57a3ffa8aee3ff59f26e0bab17f27789e6306a))
+* WiFiAnalyzer AMOLED black theme and accent color patches ([a4aa81e](https://github.com/KoenHHH/Morphe-Patches/commit/a4aa81e59a4fdb80b0b1a945e48c83f2cb5dc5f9))
+
+### 🐛 Bug Fixes
+
+* revert stay in settings change ([f66be74](https://github.com/KoenHHH/Morphe-Patches/commit/f66be74ca85bca110e8c3064b21e60f05ce2aa2d))
+* stay in settings after changing a Morphe option ([ce4de2a](https://github.com/KoenHHH/Morphe-Patches/commit/ce4de2a7941d49799179f8e4bb574c0bdae9d0f1))
+
 ## [1.3.0-dev.4](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-31)
 
 ### 🐛 Bug Fixes
