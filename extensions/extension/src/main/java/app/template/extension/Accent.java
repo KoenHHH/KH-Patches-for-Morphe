@@ -38,7 +38,7 @@ final class Accent {
 
     private static TreeMap<Integer, Integer> wanted(Activity a) {
         TreeMap<Integer, Integer> colors = new TreeMap<>();
-        if (Morphe.amoled(a)) {
+        if (Morphe.amoled(a) || AmazeSkin.on(a)) {
             for (String name : Morphe.names(a, "morphe_amoled_colors")) put(a, colors, name, Color.BLACK);
         }
         String[] accents = Morphe.names(a, "morphe_accent");

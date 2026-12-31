@@ -24,6 +24,7 @@ public final class Morphe implements Application.ActivityLifecycleCallbacks {
     public static void init(Application app) {
         if (started) return;
         started = true;
+        AmazeSkin.sync(app);
         app.registerActivityLifecycleCallbacks(new Morphe());
     }
 
