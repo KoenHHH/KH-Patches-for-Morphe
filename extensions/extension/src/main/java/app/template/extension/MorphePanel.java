@@ -55,7 +55,12 @@ public final class MorphePanel extends LinearLayout {
     }
 
     private int accentColor() {
-        return themeColor(Morphe.res(getContext(), "colorPrimary", "attr"), 0xffef5350);
+        Context c = getContext();
+        String[] names = Morphe.names(c, "morphe_accent");
+        int id = names.length == 0 ? 0 : Morphe.res(c, names[0], "color");
+        if (id != 0) return c.getColor(id);
+        String attr = Morphe.res(c, "morphe_amoled_colors", "string") != 0 ? "colorAccent" : "colorPrimary";
+        return themeColor(Morphe.res(c, attr, "attr"), 0xffef5350);
     }
 
     private void recreate() {
