@@ -1,3 +1,9 @@
+## [1.3.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-31)
+
+### ✨ New Features
+
+* Amaze AMOLED black theme patch ([7f57a3f](https://github.com/KoenHHH/Morphe-Patches/commit/7f57a3ffa8aee3ff59f26e0bab17f27789e6306a))
+
 ## [1.3.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-31)
 
 ### ✨ New Features
