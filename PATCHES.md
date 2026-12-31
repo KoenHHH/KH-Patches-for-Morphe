@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0** (`main`) · **7 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.4.0-dev.1** (`dev`) · **8 patches** across **5 apps** · back to [README](README.md)
 
 ---
 
@@ -12,6 +12,16 @@
 |---|---|
 | **AMOLED Black Theme** | Adds an AMOLED black switch to the Morphe section in AdAway's settings. |
 | **Accent Color** | Adds an accent color wheel to the Morphe section in AdAway's settings (Android 11+). |
+
+---
+
+## Aegis Authenticator (com.beemdevelopment.aegis)
+
+**Supported versions:** `3.4.3`
+
+| Patch | Details |
+|---|---|
+| **Accent Color** | Adds an accent color wheel to the Morphe section of the settings (Android 11+). |
 
 ---
 

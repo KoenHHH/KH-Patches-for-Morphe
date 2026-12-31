@@ -1,3 +1,9 @@
+## [1.4.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0...v1.4.0-dev.1) (2026-12-31)
+
+### ✨ New Features
+
+* Aegis accent color patch ([8e591d3](https://github.com/KoenHHH/Morphe-Patches/commit/8e591d3a8b616f485816989110a32ce15773d2c3))
+
 ## [1.3.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0...v1.3.0) (2026-12-31)
 
 ### ✨ New Features
