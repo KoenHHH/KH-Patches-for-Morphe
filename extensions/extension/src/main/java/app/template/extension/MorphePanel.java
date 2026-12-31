@@ -32,7 +32,7 @@ public final class MorphePanel extends LinearLayout {
         heading.getPaint().setFakeBoldText(true);
         addView(heading, -1, -2);
 
-        if (Morphe.res(c, "MorpheAmoled", "style") != 0) addAmoled(c);
+        if (Morphe.res(c, "MorpheAmoled", "style") != 0 || AmazeSkin.present(c)) addAmoled(c);
         if (Morphe.res(c, "morphe_accent", "string") != 0) addAccent(c);
     }
 
@@ -55,7 +55,13 @@ public final class MorphePanel extends LinearLayout {
     }
 
     private int accentColor() {
-        return themeColor(Morphe.res(getContext(), "colorPrimary", "attr"), 0xffef5350);
+        Context c = getContext();
+        if (AmazeSkin.present(c)) return AmazeSkin.accent(c);
+        String[] names = Morphe.names(c, "morphe_accent");
+        int id = names.length == 0 ? 0 : Morphe.res(c, names[0], "color");
+        if (id != 0) return c.getColor(id);
+        String attr = Morphe.res(c, "morphe_amoled_colors", "string") != 0 ? "colorAccent" : "colorPrimary";
+        return themeColor(Morphe.res(c, attr, "attr"), 0xffef5350);
     }
 
     private void recreate() {
@@ -75,8 +81,9 @@ public final class MorphePanel extends LinearLayout {
         check.setButtonTintList(ColorStateList.valueOf(accentColor()));
         check.setChecked(Morphe.prefs(c).getBoolean("amoled", true));
         check.setOnCheckedChangeListener((v, on) -> {
-            Morphe.prefs(c).edit().putBoolean("amoled", on).apply();
-            recreate();
+            Morphe.prefs(c).edit().putBoolean("amoled", on).commit();
+            if (AmazeSkin.present(c)) AmazeSkin.restart(c);
+            else recreate();
         });
         row.addView(check, -2, -2);
         row.setOnClickListener(v -> check.toggle());
