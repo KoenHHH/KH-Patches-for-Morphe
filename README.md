@@ -25,7 +25,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.5.0](https://github.com/KoenHHH/KH-Patches-for-Morphe/releases/tag/v1.5.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**10 patches** across **6 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.6.0-dev.1](https://github.com/KoenHHH/KH-Patches-for-Morphe/releases/tag/v1.6.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**12 patches** across **7 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -33,8 +33,9 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 | 2 | [**Aegis Authenticator**](PATCHES.md#aegis-authenticator-combeemdevelopmentaegis) | 1 | `3.4.3` | [`com.beemdevelopment.aegis`](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis) |
 | 3 | [**Amaze File Manager**](PATCHES.md#amaze-file-manager-comamazefilemanager) | 1 | `3.11.5` | [`com.amaze.filemanager`](https://play.google.com/store/apps/details?id=com.amaze.filemanager) |
 | 4 | [**BCR-GUI**](PATCHES.md#bcr-gui-comgithubnicoracbcrgui) | 2 | `1.16.3` | [`com.github.nicorac.bcrgui`](https://play.google.com/store/apps/details?id=com.github.nicorac.bcrgui) |
-| 5 | [**Key Mapper**](PATCHES.md#key-mapper-iogithubsds100keymapper) | 2 | `4.7.3-foss` | [`io.github.sds100.keymapper`](https://play.google.com/store/apps/details?id=io.github.sds100.keymapper) |
-| 6 | [**WiFiAnalyzer**](PATCHES.md#wifianalyzer-comvremwifianalyzer) | 2 | `3.3.1` | [`com.vrem.wifianalyzer`](https://play.google.com/store/apps/details?id=com.vrem.wifianalyzer) |
+| 5 | [**GPTMobile**](PATCHES.md#gptmobile-devchungjungsoogptmobile) | 2 | `0.10.0` | [`dev.chungjungsoo.gptmobile`](https://play.google.com/store/apps/details?id=dev.chungjungsoo.gptmobile) |
+| 6 | [**Key Mapper**](PATCHES.md#key-mapper-iogithubsds100keymapper) | 2 | `4.7.3-foss` | [`io.github.sds100.keymapper`](https://play.google.com/store/apps/details?id=io.github.sds100.keymapper) |
+| 7 | [**WiFiAnalyzer**](PATCHES.md#wifianalyzer-comvremwifianalyzer) | 2 | `3.3.1` | [`com.vrem.wifianalyzer`](https://play.google.com/store/apps/details?id=com.vrem.wifianalyzer) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally

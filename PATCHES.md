@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.5.0** (`main`) · **10 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.6.0-dev.1** (`dev`) · **12 patches** across **7 apps** · back to [README](README.md)
 
 ---
 
@@ -43,6 +43,17 @@
 |---|---|
 | **AMOLED Black Theme** | Adds an AMOLED black switch to the KH Patches section of the settings. |
 | **Accent Color** | Adds an accent color picker to the KH Patches section of the settings. |
+
+---
+
+## GPTMobile (dev.chungjungsoo.gptmobile)
+
+**Supported versions:** `0.10.0`
+
+| Patch | Details |
+|---|---|
+| **AMOLED Black Theme** | Makes the dark theme pure black. |
+| **Accent Color** | Changes the accent color. Pick it in the patch options.<br><sub>Options: Accent color</sub> |
 
 ---
 
