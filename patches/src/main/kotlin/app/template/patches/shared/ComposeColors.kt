@@ -18,13 +18,13 @@ internal object ThemeColorsFingerprint : Fingerprint(
 )
 
 /** Replaces color constants, keyed by their original ARGB value. */
-internal fun replaceColors(colors: Map<Long, Long>) {
-    val method = ThemeColorsFingerprint.method
+internal fun replaceColors(colors: Map<Long, Long>, fingerprint: Fingerprint = ThemeColorsFingerprint) {
+    val method = fingerprint.method
     method.implementation!!.instructions.toList().forEachIndexed { index, instruction ->
         val original = (instruction as? WideLiteralInstruction)?.wideLiteral ?: return@forEachIndexed
         val color = colors[original] ?: return@forEachIndexed
         val register = (instruction as OneRegisterInstruction).registerA
-        method.replaceInstruction(index, "const-wide v$register, 0x${color.toString(16)}L")
+        method.replaceInstruction(index, "const-wide v$register, 0x%xL".format(color))
     }
 }
 
