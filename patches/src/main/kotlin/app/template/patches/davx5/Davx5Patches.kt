@@ -1,6 +1,7 @@
 package app.template.patches.davx5
 
 import app.morphe.patcher.Fingerprint
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
@@ -148,7 +149,7 @@ val davx5AmoledPatch = bytecodePatch(
                 0xFF292929L to 0xFF000000L, // surface, top bar
                 0xFF333333L to 0xFF000000L,
                 0xFF141414L to 0xFF000000L,
-                0xFF1F1F1FL to 0xFF0D0D0DL,
+                0xFF1F1F1FL to 0xFF000000L, // sidebar
                 0xFF3A3A3AL to 0xFF0D0D0DL,
                 0xFF363636L to 0xFF161616L,
                 0xFF383838L to 0xFF121212L,
@@ -206,5 +207,34 @@ val davx5AccentPatch = bytecodePatch(
         listOf(0xFF2B4310L, 0xFF3E332EL, 0xFF4B661BL, 0xFFEDF5E4L, 0xFFFFEADBL, 0xFFF0F8E2L)
             .forEach { dark[it] = onAccent }
         replace(DarkColorsFingerprint, dark)
+    }
+}
+
+private object IntroActivityOnCreateFingerprint : Fingerprint(
+    definingClass = "Lat/bitfire/davdroid/ui/intro/IntroActivity;",
+    name = "onCreate",
+    returnType = "V",
+    parameters = listOf("Landroid/os/Bundle;")
+)
+
+@Suppress("unused")
+val davx5SkipSetupPatch = bytecodePatch(
+    name = "Skip Setup Screens",
+    description = "Closes the setup screens as soon as they open. Set permissions and battery optimization yourself.",
+    default = true
+) {
+    compatibleWith(COMPATIBILITY_DAVX5)
+
+    execute {
+        // Right after super.onCreate, report success to the accounts screen and close.
+        IntroActivityOnCreateFingerprint.method.addInstructions(
+            1,
+            """
+                const/4 v0, -0x1
+                invoke-virtual { p0, v0 }, Landroid/app/Activity;->setResult(I)V
+                invoke-virtual { p0 }, Landroid/app/Activity;->finish()V
+                return-void
+            """
+        )
     }
 }
