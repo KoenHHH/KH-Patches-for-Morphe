@@ -1,3 +1,9 @@
+## [1.6.0-dev.4](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.6.0-dev.3...v1.6.0-dev.4) (2027-01-01)
+
+### ✨ New Features
+
+* **DAVx5:** skip setup screens patch and black sidebar ([ab500cf](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/ab500cf97a6d35a43663639b8c3ee86de951cc15))
+
 ## [1.6.0-dev.3](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.6.0-dev.2...v1.6.0-dev.3) (2027-01-01)
 
 ### 🐛 Bug Fixes

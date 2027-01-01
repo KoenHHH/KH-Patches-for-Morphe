@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.6.0-dev.3** (`dev`) · **14 patches** across **8 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.6.0-dev.4** (`dev`) · **15 patches** across **8 apps** · back to [README](README.md)
 
 ---
 
@@ -54,6 +54,7 @@
 |---|---|
 | **AMOLED Black Theme** | Makes the dark theme, setup screens and sidebar header pure black. |
 | **Accent Color** | Changes the accent color. Pick it in the patch options.<br><sub>Options: Accent color</sub> |
+| **Skip Setup Screens** | Closes the setup screens as soon as they open. Set permissions and battery optimization yourself. |
 
 ---
 

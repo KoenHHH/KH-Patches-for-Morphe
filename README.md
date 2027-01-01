@@ -25,7 +25,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.6.0-dev.3](https://github.com/KoenHHH/KH-Patches-for-Morphe/releases/tag/v1.6.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**14 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.6.0-dev.4](https://github.com/KoenHHH/KH-Patches-for-Morphe/releases/tag/v1.6.0-dev.4)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**15 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 | 2 | [**Aegis Authenticator**](PATCHES.md#aegis-authenticator-combeemdevelopmentaegis) | 1 | `3.4.3` | [`com.beemdevelopment.aegis`](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis) |
 | 3 | [**Amaze File Manager**](PATCHES.md#amaze-file-manager-comamazefilemanager) | 1 | `3.11.5` | [`com.amaze.filemanager`](https://play.google.com/store/apps/details?id=com.amaze.filemanager) |
 | 4 | [**BCR-GUI**](PATCHES.md#bcr-gui-comgithubnicoracbcrgui) | 2 | `1.16.3` | [`com.github.nicorac.bcrgui`](https://play.google.com/store/apps/details?id=com.github.nicorac.bcrgui) |
-| 5 | [**DAVx5**](PATCHES.md#davx5-atbitfiredavdroid) | 2 | `4.5.24.1-ose` | [`at.bitfire.davdroid`](https://play.google.com/store/apps/details?id=at.bitfire.davdroid) |
+| 5 | [**DAVx5**](PATCHES.md#davx5-atbitfiredavdroid) | 3 | `4.5.24.1-ose` | [`at.bitfire.davdroid`](https://play.google.com/store/apps/details?id=at.bitfire.davdroid) |
 | 6 | [**GPTMobile**](PATCHES.md#gptmobile-devchungjungsoogptmobile) | 2 | `0.10.0` | [`dev.chungjungsoo.gptmobile`](https://play.google.com/store/apps/details?id=dev.chungjungsoo.gptmobile) |
 | 7 | [**Key Mapper**](PATCHES.md#key-mapper-iogithubsds100keymapper) | 2 | `4.7.3-foss` | [`io.github.sds100.keymapper`](https://play.google.com/store/apps/details?id=io.github.sds100.keymapper) |
 | 8 | [**WiFiAnalyzer**](PATCHES.md#wifianalyzer-comvremwifianalyzer) | 2 | `3.3.1` | [`com.vrem.wifianalyzer`](https://play.google.com/store/apps/details?id=com.vrem.wifianalyzer) |
