@@ -1,7 +1,7 @@
 {
-  "created_at": "2027-01-01T10:31:00",
-  "description": "## [1.6.0-dev.3](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.6.0-dev.2...v1.6.0-dev.3) (2027-01-01)\n\n### 🐛 Bug Fixes\n\n* **DAVx5:** black setup screens and sidebar header ([4e74c3b](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/4e74c3b4c8edc3144cbd80d972cfe2a3f1f28bc7))",
-  "download_url": "https://github.com/KoenHHH/KH-Patches-for-Morphe/releases/download/v1.6.0-dev.3/patches-1.6.0-dev.3.mpp",
+  "created_at": "2027-01-01T10:43:49",
+  "description": "## [1.6.0-dev.4](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.6.0-dev.3...v1.6.0-dev.4) (2027-01-01)\n\n### ✨ New Features\n\n* **DAVx5:** skip setup screens patch and black sidebar ([ab500cf](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/ab500cf97a6d35a43663639b8c3ee86de951cc15))",
+  "download_url": "https://github.com/KoenHHH/KH-Patches-for-Morphe/releases/download/v1.6.0-dev.4/patches-1.6.0-dev.4.mpp",
   "signature_download_url": "",
-  "version": "1.6.0-dev.3"
+  "version": "1.6.0-dev.4"
 }
