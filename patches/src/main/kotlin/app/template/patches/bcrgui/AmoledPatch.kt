@@ -31,7 +31,7 @@ var root = document.documentElement;
       if (!section) {
         section = document.createElement('div');
         section.id = 'morphe-look';
-        section.innerHTML = '<ion-item-divider><h4>Morphe</h4></ion-item-divider>';
+        section.innerHTML = '<ion-item-divider><h4>KH Patches</h4></ion-item-divider>';
         list.appendChild(section);
       }
       var box = document.createElement('div');
@@ -157,7 +157,7 @@ private fun ResourcePatchContext.addScript(fileName: String, js: String) {
 @Suppress("unused")
 val amoledThemePatch = rawResourcePatch(
     name = "AMOLED Black Theme",
-    description = "Adds an AMOLED black switch to the app's settings.",
+    description = "Adds an AMOLED black switch to the KH Patches section of the settings.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_BCR_GUI)
@@ -168,7 +168,7 @@ val amoledThemePatch = rawResourcePatch(
 @Suppress("unused")
 val accentColorPatch = rawResourcePatch(
     name = "Accent Color",
-    description = "Adds an accent color wheel to the app's settings.",
+    description = "Adds an accent color wheel to the KH Patches section of the settings.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_BCR_GUI)

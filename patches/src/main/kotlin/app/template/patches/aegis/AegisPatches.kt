@@ -56,7 +56,7 @@ private val menuPatch = resourcePatch {
 @Suppress("unused")
 val aegisAccentPatch = resourcePatch(
     name = "Accent Color",
-    description = "Adds an accent color wheel to the Morphe section of the settings (Android 11+).",
+    description = "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_AEGIS)

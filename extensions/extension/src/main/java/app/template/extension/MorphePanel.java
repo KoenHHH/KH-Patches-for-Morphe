@@ -18,7 +18,7 @@ import android.widget.LinearLayout;
 import android.widget.SeekBar;
 import android.widget.TextView;
 
-/** The "Morphe" section inside the app's settings. Shows only the applied patches. */
+/** The "KH Patches" section inside the app's settings. Shows only the applied patches. */
 public final class MorphePanel extends LinearLayout {
     private final float dp = getResources().getDisplayMetrics().density;
 
@@ -28,7 +28,7 @@ public final class MorphePanel extends LinearLayout {
         setGravity(Gravity.CENTER_HORIZONTAL);
         setPadding(px(16), px(16), px(16), px(24));
 
-        TextView heading = text("Morphe", 20);
+        TextView heading = text("KH Patches", 20);
         heading.getPaint().setFakeBoldText(true);
         addView(heading, -1, -2);
 

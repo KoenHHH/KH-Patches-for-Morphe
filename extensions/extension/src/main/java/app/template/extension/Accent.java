@@ -31,8 +31,8 @@ final class Accent {
             if (old != null) old.close();
             current = key;
         } catch (Exception e) {
-            android.util.Log.e("Morphe", "Color override failed", e);
-            android.widget.Toast.makeText(a, "Morphe colors failed: " + e, android.widget.Toast.LENGTH_LONG).show();
+            android.util.Log.e("KH Patches", "Color override failed", e);
+            android.widget.Toast.makeText(a, "KH Patches colors failed: " + e, android.widget.Toast.LENGTH_LONG).show();
         }
     }
 
