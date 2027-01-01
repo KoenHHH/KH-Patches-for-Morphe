@@ -1,10 +1,10 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.4.0-dev.2",
+  "version": "1.4.0-dev.3",
   "patches": [
     {
       "name": "AMOLED Black Theme",
-      "description": "Adds an AMOLED black switch to the Morphe section in AdAway's settings.",
+      "description": "Adds an AMOLED black switch to the KH Patches section of the settings.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -38,7 +38,7 @@
     },
     {
       "name": "AMOLED Black Theme",
-      "description": "Blackens the header, status bar and grey bars, with a switch in the Morphe section of the settings.",
+      "description": "Blackens the header, status bar and grey bars, with a switch in the KH Patches section of the settings.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -65,7 +65,7 @@
     },
     {
       "name": "AMOLED Black Theme",
-      "description": "Adds an AMOLED black switch to the app's settings.",
+      "description": "Adds an AMOLED black switch to the KH Patches section of the settings.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -126,7 +126,7 @@
     },
     {
       "name": "AMOLED Black Theme",
-      "description": "Makes the grey parts black, with a switch in the Morphe section of the settings (Android 11+).",
+      "description": "Makes the grey parts black, with a switch in the KH Patches section of the settings (Android 11+).",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -153,7 +153,7 @@
     },
     {
       "name": "Accent Color",
-      "description": "Adds an accent color wheel to the Morphe section in AdAway's settings (Android 11+).",
+      "description": "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -187,7 +187,7 @@
     },
     {
       "name": "Accent Color",
-      "description": "Adds an accent color wheel to the Morphe section of the settings (Android 11+).",
+      "description": "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -214,7 +214,7 @@
     },
     {
       "name": "Accent Color",
-      "description": "Adds an accent color wheel to the app's settings.",
+      "description": "Adds an accent color wheel to the KH Patches section of the settings.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -292,7 +292,7 @@
     },
     {
       "name": "Accent Color",
-      "description": "Adds an accent color wheel to the Morphe section of the settings (Android 11+).",
+      "description": "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
       "default": true,
       "category": null,
       "compatiblePackages": [

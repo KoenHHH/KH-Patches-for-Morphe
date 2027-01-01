@@ -1,3 +1,9 @@
+## [1.4.0-dev.3](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* rename Morphe branding to KH Patches ([75d2e77](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/75d2e77be42baedf694fb8e4229e46cfa5d5ffda))
+
 ## [1.4.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2027-01-01)
 
 ### ✨ New Features
