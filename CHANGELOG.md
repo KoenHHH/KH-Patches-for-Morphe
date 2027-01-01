@@ -1,3 +1,15 @@
+## [1.5.0-dev.2](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.5.0-dev.1...v1.5.0-dev.2) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* **AdAway, Aegis Authenticator, Amaze File Manager, BCR-GUI, Key Mapper, WiFiAnalyzer:** refresh all apps ([f15b6e6](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/f15b6e630a2cb44224927938df2a89f44292af3d))
+
+## [1.5.0-dev.1](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.4.0...v1.5.0-dev.1) (2027-01-01)
+
+### ✨ New Features
+
+* **AdAway, Aegis, WiFiAnalyzer, BCR-GUI:** color picker with hex input ([31cd279](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/31cd279f3154cd425db794b86d515aaa445a44f4))
+
 ## [1.4.0](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.3.0...v1.4.0) (2027-01-01)
 
 ### ✨ New Features

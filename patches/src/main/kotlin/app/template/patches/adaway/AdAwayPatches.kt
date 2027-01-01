@@ -87,14 +87,14 @@ val adAwayAmoledPatch = resourcePatch(
 @Suppress("unused")
 val adAwayAccentPatch = resourcePatch(
     name = "Accent Color",
-    description = "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
+    description = "Adds an accent color picker to the KH Patches section of the settings (Android 11+).",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_ADAWAY)
     dependsOn(menuPatch)
 
     execute {
-        // The extension shows the color wheel only when this string exists.
+        // The extension shows the color picker only when this string exists.
         document("res/values/strings.xml").use { document ->
             document.documentElement.child("string", "name" to "morphe_accent").textContent = "primary,primaryVariant"
         }
