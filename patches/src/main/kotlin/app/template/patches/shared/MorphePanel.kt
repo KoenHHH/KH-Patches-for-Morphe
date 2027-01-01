@@ -10,7 +10,7 @@ internal fun Element.child(tag: String, vararg attributes: Pair<String, String>)
     return element
 }
 
-/** Layout of the "Morphe" section, drawn by the extension's MorphePanel. */
+/** Layout of the "KH Patches" section, drawn by the extension's MorphePanel. */
 internal fun addPanelLayout(file: File) = file.writeText(
     """<?xml version="1.0" encoding="utf-8"?>
 <app.template.extension.MorphePanel xmlns:android="http://schemas.android.com/apk/res/android"

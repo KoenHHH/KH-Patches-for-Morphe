@@ -1,3 +1,21 @@
+## [1.4.0-dev.3](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* rename Morphe branding to KH Patches ([75d2e77](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/75d2e77be42baedf694fb8e4229e46cfa5d5ffda))
+
+## [1.4.0-dev.2](https://github.com/KoenHHH/Morphe-Patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2027-01-01)
+
+### ✨ New Features
+
+* Key Mapper AMOLED black theme and accent color patches ([e7557a9](https://github.com/KoenHHH/Morphe-Patches/commit/e7557a93b61709677dcce2d9006199a334efd8b5))
+
+## [1.4.0-dev.1](https://github.com/KoenHHH/Morphe-Patches/compare/v1.3.0...v1.4.0-dev.1) (2026-12-31)
+
+### ✨ New Features
+
+* Aegis accent color patch ([8e591d3](https://github.com/KoenHHH/Morphe-Patches/commit/8e591d3a8b616f485816989110a32ce15773d2c3))
+
 ## [1.3.0](https://github.com/KoenHHH/Morphe-Patches/compare/v1.2.0...v1.3.0) (2026-12-31)
 
 ### ✨ New Features

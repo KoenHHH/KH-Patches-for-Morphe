@@ -56,7 +56,7 @@ private val menuPatch = resourcePatch {
 @Suppress("unused")
 val adAwayAmoledPatch = resourcePatch(
     name = "AMOLED Black Theme",
-    description = "Adds an AMOLED black switch to the Morphe section in AdAway's settings.",
+    description = "Adds an AMOLED black switch to the KH Patches section of the settings.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_ADAWAY)
@@ -87,7 +87,7 @@ val adAwayAmoledPatch = resourcePatch(
 @Suppress("unused")
 val adAwayAccentPatch = resourcePatch(
     name = "Accent Color",
-    description = "Adds an accent color wheel to the Morphe section in AdAway's settings (Android 11+).",
+    description = "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_ADAWAY)

@@ -56,7 +56,7 @@ private val menuPatch = resourcePatch {
 @Suppress("unused")
 val wifiAnalyzerAmoledPatch = resourcePatch(
     name = "AMOLED Black Theme",
-    description = "Makes the grey parts black, with a switch in the Morphe section of the settings (Android 11+).",
+    description = "Makes the grey parts black, with a switch in the KH Patches section of the settings (Android 11+).",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_WIFIANALYZER)
@@ -99,7 +99,7 @@ val wifiAnalyzerAmoledPatch = resourcePatch(
 @Suppress("unused")
 val wifiAnalyzerAccentPatch = resourcePatch(
     name = "Accent Color",
-    description = "Adds an accent color wheel to the Morphe section of the settings (Android 11+).",
+    description = "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_WIFIANALYZER)

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0** (`main`) · **7 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.4.0-dev.3** (`dev`) · **10 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -10,8 +10,18 @@
 
 | Patch | Details |
 |---|---|
-| **AMOLED Black Theme** | Adds an AMOLED black switch to the Morphe section in AdAway's settings. |
-| **Accent Color** | Adds an accent color wheel to the Morphe section in AdAway's settings (Android 11+). |
+| **AMOLED Black Theme** | Adds an AMOLED black switch to the KH Patches section of the settings. |
+| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings (Android 11+). |
+
+---
+
+## Aegis Authenticator (com.beemdevelopment.aegis)
+
+**Supported versions:** `3.4.3`
+
+| Patch | Details |
+|---|---|
+| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings (Android 11+). |
 
 ---
 
@@ -21,7 +31,7 @@
 
 | Patch | Details |
 |---|---|
-| **AMOLED Black Theme** | Blackens the header, status bar and grey bars, with a switch in the Morphe section of the settings. |
+| **AMOLED Black Theme** | Blackens the header, status bar and grey bars, with a switch in the KH Patches section of the settings. |
 
 ---
 
@@ -31,8 +41,19 @@
 
 | Patch | Details |
 |---|---|
-| **AMOLED Black Theme** | Adds an AMOLED black switch to the app's settings. |
-| **Accent Color** | Adds an accent color wheel to the app's settings. |
+| **AMOLED Black Theme** | Adds an AMOLED black switch to the KH Patches section of the settings. |
+| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings. |
+
+---
+
+## Key Mapper (io.github.sds100.keymapper)
+
+**Supported versions:** `4.7.3-foss`
+
+| Patch | Details |
+|---|---|
+| **AMOLED Black Theme** | Makes the dark theme pure black. |
+| **Accent Color** | Changes the accent color. Pick it in the patch options.<br><sub>Options: Accent color</sub> |
 
 ---
 
@@ -42,7 +63,7 @@
 
 | Patch | Details |
 |---|---|
-| **AMOLED Black Theme** | Makes the grey parts black, with a switch in the Morphe section of the settings (Android 11+). |
-| **Accent Color** | Adds an accent color wheel to the Morphe section of the settings (Android 11+). |
+| **AMOLED Black Theme** | Makes the grey parts black, with a switch in the KH Patches section of the settings (Android 11+). |
+| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings (Android 11+). |
 
 ---

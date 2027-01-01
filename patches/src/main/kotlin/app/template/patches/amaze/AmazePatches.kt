@@ -56,7 +56,7 @@ private val menuPatch = resourcePatch {
 @Suppress("unused")
 val amazeAmoledPatch = resourcePatch(
     name = "AMOLED Black Theme",
-    description = "Blackens the header, status bar and grey bars, with a switch in the Morphe section of the settings.",
+    description = "Blackens the header, status bar and grey bars, with a switch in the KH Patches section of the settings.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_AMAZE)
