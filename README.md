@@ -1,8 +1,17 @@
-# 👋🧩 KH-Patches-for-Morphe
+# 👋🧩 KH Patches
 
-## ❓ About
+[![Latest release](https://img.shields.io/github/v/release/KoenHHH/KH-Patches-for-Morphe?style=for-the-badge)](https://github.com/KoenHHH/KH-Patches-for-Morphe/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/KoenHHH/KH-Patches-for-Morphe/total?style=for-the-badge&label=Downloads)](https://github.com/KoenHHH/KH-Patches-for-Morphe/releases)
+[![Stars](https://img.shields.io/github/stars/KoenHHH/KH-Patches-for-Morphe?style=for-the-badge)](https://github.com/KoenHHH/KH-Patches-for-Morphe/stargazers)
+[![Forks](https://img.shields.io/github/forks/KoenHHH/KH-Patches-for-Morphe?style=for-the-badge)](https://github.com/KoenHHH/KH-Patches-for-Morphe/forks)
+[![Issues](https://img.shields.io/github/issues/KoenHHH/KH-Patches-for-Morphe?style=for-the-badge)](https://github.com/KoenHHH/KH-Patches-for-Morphe/issues)
+[![License](https://img.shields.io/github/license/KoenHHH/KH-Patches-for-Morphe?style=for-the-badge)](https://github.com/KoenHHH/KH-Patches-for-Morphe/blob/main/LICENSE)
 
-Patches for apps I like.
+## About
+
+Patches for apps I like and use.
+
+This is my personal collection of patches
 
 ### How to use these patches
 
@@ -39,4 +48,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+KH Patches are licensed under the [GNU General Public License v3.0](LICENSE)
