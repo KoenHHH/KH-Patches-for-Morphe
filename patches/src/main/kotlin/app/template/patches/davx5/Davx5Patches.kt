@@ -1,6 +1,10 @@
 package app.template.patches.davx5
 
 import app.morphe.patcher.Fingerprint
+import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
+import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
+import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
+import com.android.tools.smali.dexlib2.iface.reference.FieldReference
 import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
@@ -50,6 +54,64 @@ private fun replace(fingerprint: Fingerprint, colors: Map<Long, Long>) = replace
     fingerprint
 )
 
+// The setup screens and the sidebar header use fixed colors outside the dark theme.
+private object WelcomePageFingerprint : Fingerprint(
+    definingClass = "Lat/bitfire/davdroid/ui/intro/WelcomePage;",
+    name = "ContentPortrait"
+)
+
+// The compiler moved the setup screens' bottom bar into this class.
+private object IntroBarFingerprint : Fingerprint(
+    definingClass = "Landroidx/compose/animation/CrossfadeKt\$\$ExternalSyntheticLambda0;",
+    name = "invoke"
+)
+
+private object DrawerHeaderFingerprint : Fingerprint(
+    definingClass = "Lat/bitfire/davdroid/ui/AccountsDrawerHandlerKt;",
+    name = "BrandingHeader"
+)
+
+/**
+ * Replaces the first reads of theme colors in a method, in the order they appear.
+ * Each pair is the ColorScheme field and the ARGB color to use instead.
+ */
+private fun overrideThemeColors(fingerprint: Fingerprint, vararg overrides: Pair<String, Long>) {
+    val method = fingerprint.method
+    val pending = overrides.toMutableList()
+
+    method.implementation!!.instructions.toList().forEachIndexed { index, instruction ->
+        val field = (instruction as? ReferenceInstruction)?.reference as? FieldReference
+            ?: return@forEachIndexed
+        if (field.definingClass != "Landroidx/compose/material3/ColorScheme;") return@forEachIndexed
+
+        val next = pending.firstOrNull() ?: return@forEachIndexed
+        if (field.name != next.first) return@forEachIndexed
+        pending.removeAt(0)
+
+        val register = (instruction as OneRegisterInstruction).registerA
+        method.replaceInstruction(index, "const-wide v$register, 0x%xL".format(packed(next.second)))
+    }
+
+    check(pending.isEmpty()) { "Colors not found: $pending" }
+}
+
+private fun blackenFixedScreens() {
+    val black = 0xFF000000L
+
+    overrideThemeColors(WelcomePageFingerprint, "primary" to black)
+    overrideThemeColors(
+        IntroBarFingerprint,
+        "primary" to black, // bar
+        "onPrimary" to 0xFFFFFFFFL, // current page dot
+        "tertiary" to 0xFF555555L, // other dots
+        "tertiary" to black // next button
+    )
+    overrideThemeColors(DrawerHeaderFingerprint, "primary" to black) // behind the logo
+
+    // The header itself is Color.DarkGray.
+    replace(DrawerHeaderFingerprint, mapOf(0xFF444444L to black))
+}
+
 // The status and navigation bars show the dark theme's window background.
 private val blackBarsPatch = resourcePatch {
     execute {
@@ -70,13 +132,15 @@ private val blackBarsPatch = resourcePatch {
 @Suppress("unused")
 val davx5AmoledPatch = bytecodePatch(
     name = "AMOLED Black Theme",
-    description = "Makes the dark theme pure black.",
+    description = "Makes the dark theme, setup screens and sidebar header pure black.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_DAVX5)
     dependsOn(blackBarsPatch)
 
     execute {
+        blackenFixedScreens()
+
         replace(
             DarkColorsFingerprint,
             mapOf(
