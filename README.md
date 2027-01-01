@@ -1,18 +1,15 @@
-# 👋🧩 Morphe Patches template
-
-Template repository for Morphe Patches.
+# 👋🧩 KH-Patches-for-Morphe
 
 ## ❓ About
 
 Patches for apps I like.
 
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
-
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/KoenHHH/morphe-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/KoenHHH/KH-Patches-for-Morphe
 
-<a href="https://morphe.software/add-source?github=KoenHHH/morphe-patches">
+<a href="https://morphe.software/add-source?github=KoenHHH/KH-Patches-for-Morphe
+">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
