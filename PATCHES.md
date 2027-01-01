@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.4.0-dev.1** (`dev`) · **8 patches** across **5 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.4.0-dev.2** (`dev`) · **10 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -43,6 +43,17 @@
 |---|---|
 | **AMOLED Black Theme** | Adds an AMOLED black switch to the app's settings. |
 | **Accent Color** | Adds an accent color wheel to the app's settings. |
+
+---
+
+## Key Mapper (io.github.sds100.keymapper)
+
+**Supported versions:** `4.7.3-foss`
+
+| Patch | Details |
+|---|---|
+| **AMOLED Black Theme** | Makes the dark theme pure black. |
+| **Accent Color** | Changes the accent color. Pick it in the patch options.<br><sub>Options: Accent color</sub> |
 
 ---
 
