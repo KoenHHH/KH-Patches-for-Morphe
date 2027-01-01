@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.4.0** (`main`) · **10 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.5.0-dev.1** (`dev`) · **10 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -11,7 +11,7 @@
 | Patch | Details |
 |---|---|
 | **AMOLED Black Theme** | Adds an AMOLED black switch to the KH Patches section of the settings. |
-| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings (Android 11+). |
+| **Accent Color** | Adds an accent color picker to the KH Patches section of the settings (Android 11+). |
 
 ---
 
@@ -21,7 +21,7 @@
 
 | Patch | Details |
 |---|---|
-| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings (Android 11+). |
+| **Accent Color** | Adds an accent color picker to the KH Patches section of the settings (Android 11+). |
 
 ---
 
@@ -42,7 +42,7 @@
 | Patch | Details |
 |---|---|
 | **AMOLED Black Theme** | Adds an AMOLED black switch to the KH Patches section of the settings. |
-| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings. |
+| **Accent Color** | Adds an accent color picker to the KH Patches section of the settings. |
 
 ---
 
@@ -64,6 +64,6 @@
 | Patch | Details |
 |---|---|
 | **AMOLED Black Theme** | Makes the grey parts black, with a switch in the KH Patches section of the settings (Android 11+). |
-| **Accent Color** | Adds an accent color wheel to the KH Patches section of the settings (Android 11+). |
+| **Accent Color** | Adds an accent color picker to the KH Patches section of the settings (Android 11+). |
 
 ---

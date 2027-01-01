@@ -1,3 +1,9 @@
+## [1.5.0-dev.1](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.4.0...v1.5.0-dev.1) (2027-01-01)
+
+### ✨ New Features
+
+* **AdAway, Aegis, WiFiAnalyzer, BCR-GUI:** color picker with hex input ([31cd279](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/31cd279f3154cd425db794b86d515aaa445a44f4))
+
 ## [1.4.0](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.3.0...v1.4.0) (2027-01-01)
 
 ### ✨ New Features
