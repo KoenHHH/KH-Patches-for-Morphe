@@ -5,17 +5,15 @@ import android.content.Context;
 import android.content.ContextWrapper;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
-import android.graphics.drawable.ClipDrawable;
 import android.graphics.drawable.GradientDrawable;
-import android.graphics.drawable.LayerDrawable;
 import android.os.Build;
 import android.util.AttributeSet;
 import android.util.TypedValue;
 import android.view.Gravity;
+import android.view.View;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.LinearLayout;
-import android.widget.SeekBar;
 import android.widget.TextView;
 
 /** The "KH Patches" section inside the app's settings. Shows only the applied patches. */
@@ -92,36 +90,25 @@ public final class MorphePanel extends LinearLayout {
 
     private void addAccent(Context c) {
         boolean supported = Build.VERSION.SDK_INT >= 30;
-        TextView title = text(supported ? "Accent color" : "Accent color needs Android 11+", 16);
-        title.setPadding(0, px(12), 0, px(14));
-        addView(title, -2, -2);
+        LinearLayout row = new LinearLayout(c);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        row.addView(text(supported ? "Accent color" : "Accent color needs Android 11+", 16),
+                new LayoutParams(0, -2, 1));
+        addView(row, -1, px(56));
         if (!supported) return;
 
-        ColorWheel wheel = new ColorWheel(c, Morphe.prefs(c).getInt("accent", accentColor()));
-        SeekBar bright = new SeekBar(c);
-        bright.setMax(80);
-        bright.setProgress(Math.round(wheel.hsv[2] * 100) - 20);
-        bright.setProgressDrawable(track());
-        GradientDrawable thumb = new GradientDrawable();
-        thumb.setShape(GradientDrawable.OVAL);
-        thumb.setColor(accentColor());
-        thumb.setSize(px(16), px(16));
-        bright.setThumb(thumb);
-        bright.setSplitTrack(false);
-        Runnable save = () -> {
-            Morphe.prefs(c).edit().putInt("accent", wheel.color()).apply();
+        int current = Morphe.prefs(c).getInt("accent", accentColor());
+        View dot = new View(c);
+        GradientDrawable circle = new GradientDrawable();
+        circle.setShape(GradientDrawable.OVAL);
+        circle.setColor(current);
+        circle.setStroke(px(1), 0xff777777);
+        dot.setBackground(circle);
+        row.addView(dot, px(32), px(32));
+        row.setOnClickListener(v -> ColorPicker.show(getContext(), current, color -> {
+            Morphe.prefs(c).edit().putInt("accent", color).apply();
             recreate();
-        };
-        wheel.onPicked = save;
-        bright.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
-            @Override public void onProgressChanged(SeekBar s, int p, boolean user) {
-                if (!user) return;
-                wheel.hsv[2] = (p + 20) / 100f;
-                wheel.invalidate();
-            }
-            @Override public void onStartTrackingTouch(SeekBar s) {}
-            @Override public void onStopTrackingTouch(SeekBar s) { save.run(); }
-        });
+        }));
 
         Button reset = new Button(c);
         reset.setText("Original color");
@@ -137,30 +124,6 @@ public final class MorphePanel extends LinearLayout {
             Morphe.prefs(c).edit().remove("accent").apply();
             recreate();
         });
-
-        addView(wheel, px(220), px(220));
-        LayoutParams slider = new LayoutParams(px(236), px(32));
-        slider.topMargin = px(14);
-        addView(bright, slider);
-        LayoutParams button = new LayoutParams(-2, px(40));
-        button.topMargin = px(14);
-        addView(reset, button);
-    }
-
-    private LayerDrawable track() {
-        GradientDrawable back = new GradientDrawable(), fill = new GradientDrawable();
-        back.setColor(0xffeeeeee);
-        fill.setColor(accentColor());
-        back.setCornerRadius(px(4));
-        fill.setCornerRadius(px(4));
-        LayerDrawable layers = new LayerDrawable(new android.graphics.drawable.Drawable[]{
-                back, new ClipDrawable(fill, Gravity.START, ClipDrawable.HORIZONTAL)});
-        layers.setId(0, android.R.id.background);
-        layers.setId(1, android.R.id.progress);
-        for (int i = 0; i < 2; i++) {
-            layers.setLayerHeight(i, px(8));
-            layers.setLayerGravity(i, Gravity.CENTER_VERTICAL | Gravity.FILL_HORIZONTAL);
-        }
-        return layers;
+        addView(reset, -2, px(40));
     }
 }

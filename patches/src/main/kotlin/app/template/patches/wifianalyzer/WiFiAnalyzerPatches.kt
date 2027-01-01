@@ -99,7 +99,7 @@ val wifiAnalyzerAmoledPatch = resourcePatch(
 @Suppress("unused")
 val wifiAnalyzerAccentPatch = resourcePatch(
     name = "Accent Color",
-    description = "Adds an accent color wheel to the KH Patches section of the settings (Android 11+).",
+    description = "Adds an accent color picker to the KH Patches section of the settings (Android 11+).",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_WIFIANALYZER)
