@@ -1,3 +1,9 @@
+## [1.6.0-dev.2](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.6.0-dev.1...v1.6.0-dev.2) (2027-01-01)
+
+### ✨ New Features
+
+* **DAVx5:** AMOLED black theme and accent color patches ([ef0d428](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/ef0d428a2bbd8dd462f2ce5f3daef973ef43d162))
+
 ## [1.6.0-dev.1](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.5.0...v1.6.0-dev.1) (2027-01-01)
 
 ### ✨ New Features
