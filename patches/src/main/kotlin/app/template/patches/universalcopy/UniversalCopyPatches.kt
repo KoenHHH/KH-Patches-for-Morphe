@@ -45,6 +45,9 @@ private val menuPatch = resourcePatch {
     execute {
         addPanelLayout(get("res/layout/morphe_panel.xml"))
         document("res/xml/preferences.xml").use { document ->
+            // The empty screen is decoded without the namespace, so declare it.
+            document.documentElement.setAttribute("xmlns:android", "http://schemas.android.com/apk/res/android")
+
             // The app adds its own entries in code, so a high order keeps this one at the bottom.
             document.documentElement.child(
                 "Preference",
