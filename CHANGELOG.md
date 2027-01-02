@@ -1,3 +1,9 @@
+## [1.7.0-dev.1](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.6.0...v1.7.0-dev.1) (2027-01-02)
+
+### ✨ New Features
+
+* **Universal Copy:** AMOLED black theme and accent color patches ([0657e5d](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/0657e5d35e53f3a75be10ecf462161513bb20d66))
+
 ## [1.6.0](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.5.0...v1.6.0) (2027-01-01)
 
 ### ✨ New Features
