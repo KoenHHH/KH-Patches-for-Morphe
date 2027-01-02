@@ -1,3 +1,9 @@
+## [1.7.0-dev.2](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.7.0-dev.1...v1.7.0-dev.2) (2027-01-02)
+
+### 🐛 Bug Fixes
+
+* **Universal Copy:** declare the android namespace in the settings screen ([699be7c](https://github.com/KoenHHH/KH-Patches-for-Morphe/commit/699be7c0b0d219a685fc560e59049405af6d3bba))
+
 ## [1.7.0-dev.1](https://github.com/KoenHHH/KH-Patches-for-Morphe/compare/v1.6.0...v1.7.0-dev.1) (2027-01-02)
 
 ### ✨ New Features
